@@ -25,7 +25,7 @@ class MetricsService:
             },
         }
 
-    async def get_server_temp_metrics_over_time(
+    async def get_server_metrics_over_time(
         self, node: str, days: int
     ) -> dict[str, object]:
         # CPU usage
