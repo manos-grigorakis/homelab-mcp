@@ -32,3 +32,6 @@ ehthumbs_vista.db
 
 # Local History for Visual Studio Code
 .history/
+
+# Environment
+.env
