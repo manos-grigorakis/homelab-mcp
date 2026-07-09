@@ -35,3 +35,6 @@ ehthumbs_vista.db
 
 # Environment
 .env
+
+# Certs
+certs/kubernetes-ca.crt
