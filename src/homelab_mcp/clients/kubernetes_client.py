@@ -12,6 +12,9 @@ class KubernetesClient:
     async def list_namespaces(self):
         return await self._get("/namespaces")
 
+    async def list_pods(self, namespace: str):
+        return await self._get(f"/namespaces/{namespace}/pods")
+
     async def _get(self, path: str) -> list[dict]:
         response = await self._client.get(f"api/v1{path}")
         response.raise_for_status()
